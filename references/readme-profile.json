@@ -1,0 +1,84 @@
+{
+  "skill_description": "XXD Panel 041｜Isometric Lab: rebuilds the photo's subject in isometric space as clear blocks, layers and cut faces in soft, bright, matte Japanese-style colours from the photo, and turns a theme taken from the photo into a geometric device — a base, a gap, a path or an enclosure — that the subject passes through, rests on or floats above. Faint Leonardo-style study sketches, proportion lines, arrows and tiny notes in pale pencil or sepia surround it on a wide cream-white ground. A short title and a few notes run along the isometric axes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-041 or asks for isometric illustration, axonometric study drawings or a concept model with sketch notes from a photo.",
+  "short_description": "等距研究室：把照片主体和一个主题隐喻搭进清透的等距空间，四周留着淡淡的手稿研究痕迹",
+  "zh-CN": {
+    "name": "等距研究室",
+    "tagline": "把照片主体和一个来自照片的主题隐喻，搭成一张清透的等距研究图。",
+    "look": "照片主体被拆成清楚的体块、层级和切面，在统一的等距轴线里重新组合，像一座建筑模型，但一眼还能认出它。从照片里提炼的主题被做成几何形：底座、缺口、路径或包围结构，主体在里面穿过、嵌合、悬浮或被托起。颜色是从照片调出的高明度日系清透色，哑光质感，光影轻柔。主体周围的大片米白留白里，隐约有达·芬奇手稿式的淡铅笔或赭色草图、比例线、箭头和小注释；短标题和少量注释沿等距轴线排列。",
+    "traits": ["等距秩序", "淡手稿", "日系清透色", "研究图", "东方留白"],
+    "good": [
+      "结构清楚、可以拆成体块的对象：一栋小楼、一台相机、一把椅子、一座桥",
+      "带空间关系的场景：楼梯、庭院、站台、街角",
+      "想做成概念海报、设计提案配图或知识类封面的照片"
+    ],
+    "poor": [
+      "以柔软形态为主、很难体块化的照片：飘动的布料、烟雾、浪花",
+      "需要保留真实长相的人像特写",
+      "想要普通 3D 模型、游戏场景、低多边形卡通或工程图纸的效果"
+    ]
+  },
+  "en": {
+    "name": "Isometric Lab",
+    "tagline": "Builds your photo's subject and one theme drawn from the photo into a light, clear isometric study.",
+    "look": "The subject is broken into clear blocks, layers and cut faces and reassembled on one set of isometric axes, like an architectural model that is still instantly recognisable. A theme drawn from the photo becomes a geometric device, such as a base, a gap, a path or an enclosure, that the subject passes through, fits into, floats above or rests on. Colours are bright, clear Japanese-style tones mixed from the photo, with a matte finish and gentle light. Around it, in wide cream-white space, faint Leonardo-style sketches in pencil or sepia ink, proportion lines, arrows and tiny notes appear; a short title and a few notes run along the isometric axes.",
+    "traits": ["Isometric order", "Faint study sketches", "Clear Japanese palette", "Research drawing", "Eastern whitespace"],
+    "good": [
+      "Subjects with a clear structure that can be split into blocks: a small building, a camera, a chair, a bridge",
+      "Scenes with spatial relationships: stairs, a courtyard, a platform, a street corner",
+      "Photos for a concept poster, a design-proposal image or a cover for explanatory content"
+    ],
+    "poor": [
+      "Soft, flowing subjects that resist blocks: billowing fabric, smoke, breaking waves",
+      "Close-up portraits where a real face must be kept",
+      "Requests for a standard 3D model, a game scene, low-poly cartoons or engineering drawings"
+    ]
+  },
+  "ja": {
+    "name": "アイソメトリック研究室",
+    "tagline": "写真の主役と、写真から引き出した一つのテーマを、透明感のある等角の研究図に組み立てます。",
+    "look": "主役をはっきりしたブロック、層、断面に分け、統一した等角の軸の上で組み直します。建築模型のようでいて、一目で何かがわかります。写真から引き出したテーマは土台、切り欠き、通路、囲いといった幾何学の形になり、主役はそこを通り抜けたり、はまり込んだり、浮かんだり、支えられたりします。色は写真から調合した明るく澄んだ和風の色で、つや消しの質感にやわらかな光。まわりの広い生成りの余白には、レオナルドの手稿のような淡い鉛筆やセピアのスケッチ、比例線、矢印、小さな注記がかすかに浮かび、短いタイトルと少しの注記が等角の軸に沿って並びます。",
+    "traits": ["等角の秩序", "淡い手稿", "澄んだ和の色", "研究図", "東洋の余白"],
+    "good": [
+      "構造がはっきりしてブロックに分けられる主役：小さな建物、カメラ、椅子、橋",
+      "空間の関係がある場面：階段、中庭、駅のホーム、街角",
+      "コンセプトポスター、デザイン提案の図、解説コンテンツの表紙にしたい写真"
+    ],
+    "poor": [
+      "柔らかく流れる形が中心でブロックにしにくい写真：はためく布、煙、波しぶき",
+      "本人の顔立ちを残す必要があるクローズアップの人物写真",
+      "普通の 3D モデル、ゲーム画面、ローポリのキャラクター、工学図面を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "아이소메트릭 연구실",
+    "tagline": "사진의 주인공과 사진에서 길어 올린 하나의 주제를 맑은 아이소메트릭 연구도로 짜 맞춥니다.",
+    "look": "주인공을 뚜렷한 덩어리, 층, 단면으로 나누어 하나의 아이소메트릭 축 위에서 다시 조립합니다. 건축 모형 같지만 한눈에 무엇인지 알아볼 수 있습니다. 사진에서 길어 올린 주제는 받침, 틈, 길, 둘러싼 구조 같은 기하 형태가 되고, 주인공은 그곳을 통과하거나 끼워지거나 떠 있거나 받쳐집니다. 색은 사진에서 섞어 낸 밝고 맑은 일본풍 색으로 무광 질감에 부드러운 빛을 띱니다. 주변의 넓은 미색 여백에는 레오나르도 다 빈치 수고 같은 옅은 연필이나 세피아 스케치, 비례선, 화살표, 작은 메모가 희미하게 보이고, 짧은 제목과 약간의 메모가 아이소메트릭 축을 따라 놓입니다.",
+    "traits": ["아이소메트릭 질서", "옅은 수고", "맑은 일본풍 색", "연구도", "동양적 여백"],
+    "good": [
+      "구조가 분명해 덩어리로 나눌 수 있는 대상: 작은 건물, 카메라, 의자, 다리",
+      "공간 관계가 있는 장면: 계단, 안뜰, 승강장, 길모퉁이",
+      "콘셉트 포스터, 디자인 제안 이미지, 설명 콘텐츠 표지로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "부드럽게 흐르는 형태가 중심이라 덩어리로 만들기 어려운 사진: 휘날리는 천, 연기, 부서지는 파도",
+      "실제 얼굴을 살려야 하는 인물 클로즈업",
+      "일반 3D 모델, 게임 장면, 로우폴리 캐릭터, 공학 도면을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "مختبر متساوي القياس",
+    "tagline": "يبني موضوع صورتك وفكرة واحدة مستمدة منها في دراسة إيزومترية صافية الألوان.",
+    "look": "يُفكَّك الموضوع إلى كتل وطبقات ومقاطع واضحة ويُعاد تركيبه على محاور إيزومترية موحدة، كأنه نموذج معماري يبقى مع ذلك معروفاً من النظرة الأولى. تتحول فكرة مستمدة من الصورة إلى عنصر هندسي، كقاعدة أو فجوة أو ممر أو بنية تحيط به، يعبره الموضوع أو ينطبق فيه أو يطفو فوقه أو يستند إليه. الألوان فاتحة صافية على الطريقة اليابانية ممزوجة من الصورة، بملمس غير لامع وإضاءة لطيفة. وحوله، في فراغ واسع بلون أبيض كريمي، تظهر بخفوت رسوم دراسية على طريقة دفاتر ليوناردو بالقلم الرصاص أو الحبر البني الداكن، وخطوط نِسب وأسهم وملاحظات صغيرة، ويمتد عنوان قصير وبضع ملاحظات على المحاور الإيزومترية.",
+    "traits": ["نظام إيزومتري", "رسوم دراسية باهتة", "ألوان يابانية صافية", "رسم بحثي", "فراغ شرقي"],
+    "good": [
+      "موضوعات واضحة البنية يمكن تقسيمها إلى كتل: مبنى صغير، كاميرا، كرسي، جسر",
+      "مشاهد فيها علاقات مكانية: درج، فناء، رصيف محطة، زاوية شارع",
+      "صور لملصق مفاهيمي أو صورة مقترح تصميم أو غلاف لمحتوى تعليمي"
+    ],
+    "poor": [
+      "موضوعات لينة منسابة يصعب تحويلها إلى كتل: قماش متطاير، دخان، أمواج متكسرة",
+      "صور شخصية قريبة يجب أن يبقى فيها الوجه الحقيقي",
+      "طلب نموذج ثلاثي الأبعاد عادي أو مشهد ألعاب أو رسوم مضلعات منخفضة أو رسومات هندسية"
+    ]
+  }
+}
