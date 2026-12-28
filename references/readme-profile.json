@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 041｜Isometric Lab: rebuilds the photo's subject in isometric space as clear blocks, layers and cut faces in soft, bright, matte Japanese-style colours from the photo, and turns a theme taken from the photo into a geometric device — a base, a gap, a path or an enclosure — that the subject passes through, rests on or floats above. Faint Leonardo-style study sketches, proportion lines, arrows and tiny notes in pale pencil or sepia surround it on a wide cream-white ground. A short title and a few notes run along the isometric axes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-041 or asks for isometric illustration, axonometric study drawings or a concept model with sketch notes from a photo.",
-  "short_description": "等距研究室：把照片主体和一个主题隐喻搭进清透的等距空间，四周留着淡淡的手稿研究痕迹",
+  "short_description": "米白立体块·等距视角重构·发明家笔记：把照片主体和一个主题隐喻搭进清透的等距空间，四周留着淡淡的手稿研究痕迹",
   "zh-CN": {
-    "name": "等距研究室",
+    "name": "米白立体块·等距视角重构·发明家笔记",
+    "old_name": "等距研究室",
+    "open": "实景缩进了一块齐整的浅色方台，四周绕着淡铅笔草图和尺寸线，像设计师的推演稿。",
+    "points": [
+      {
+        "title": "把暗海切成清透水块",
+        "text": "灯塔那张，海面切成方方正正的一块，白浪还围着礁石翻细沫。海水分成一层层浅色，乱石削成多面体。像从海里切下一块摆到桌上，原本压人的暗海变得又轻又清楚。",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "车镜立在街头当招牌",
+        "text": "车窗比心那张，原本挂在车门上的后视镜，立在了路边高台上。底下接出厚底座，比旁边车道的白车大一截。靠底座和大小反差，车镜换了身份，成了街头大立牌。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "提示词里的「创作研究痕迹」，专管四周的淡铅笔草图和测量线。自己写时把线压淡，画些轮廓、局部放大或结构拆解，草稿就能衬住主景。",
+    "trick_prompt": "主体拆解为清晰的体块、层级与切面，按等距轴线重组，配浅色哑光质感；四周用极淡铅笔和赭色细线画轮廓草图、局部放大与测量线。",
+    "when": "画面里有建筑、地形，或者有前后景的照片：尖顶房、灯塔、岩洞，或者带着街景的车窗照。",
     "tagline": "把照片主体和一个来自照片的主题隐喻，搭成一张清透的等距研究图。",
     "look": "照片主体被拆成清楚的体块、层级和切面，在统一的等距轴线里重新组合，像一座建筑模型，但一眼还能认出它。从照片里提炼的主题被做成几何形：底座、缺口、路径或包围结构，主体在里面穿过、嵌合、悬浮或被托起。颜色是从照片调出的高明度日系清透色，哑光质感，光影轻柔。主体周围的大片米白留白里，隐约有达·芬奇手稿式的淡铅笔或赭色草图、比例线、箭头和小注释；短标题和少量注释沿等距轴线排列。",
     "traits": ["等距秩序", "淡手稿", "日系清透色", "研究图", "东方留白"],
