@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 041｜Isometric Lab
+# XXD Panel 041｜Cream Blocks · Isometric Projection · Inventor's Notebook
 
 **Builds your photo's subject and one theme drawn from the photo into a light, clear isometric study.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The real scene shrinks into a neat pale square block. Faint pencil sketches and measurement lines run all around it, like a designer's working sheet.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2091001986519068891"><img src="./assets/examples/sample-02.jpg" alt="Dark sea cut into a clear block"></a><br><strong>Dark sea cut into a clear block</strong><br>In the lighthouse one, the sea is cut into a crisp square block, with fine white foam still rippling around the rocks. The water settles into pale layers, and the rough stones are shaved into sharp, faceted shapes. It feels like someone cut a chunk straight from the ocean and set it on a table, making that heavy dark sea look light and clear.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="The side mirror becomes a billboard"><br><strong>The side mirror becomes a billboard</strong><br>In the car-window heart picture, the side mirror from the door now stands upright on a raised platform by the road. A thick base sits right underneath it, and the mirror is a good deal bigger than the white car in the lane next to it. That base and the jump in scale give the mirror a new job, turning it into a giant freestanding billboard.</td>
+  </tr>
+</table>
+
+**Steal this trick:** In the prompt, “creative research traces” handles the faint pencil sketches and measurement lines around the edges. When writing your own, keep those lines pale and draw simple outlines, close-up details, or structural breakdowns, so the rough notes support the main scene.
+
+Copy this line:
+
+> Break the subject into clear masses, levels, and facets, then rebuild it in isometric projection along unified axes with pale, matte surfaces. Around the edges, add contour sketches, close-up details, and measurement lines in very faint pencil and fine ochre lines.
+
+**When to use it:** Photos with buildings, terrain, or a clear foreground and background: pointed-roof houses, lighthouses, rock caves, or car-window shots looking out onto a street.
+
+**Formerly:** Isometric Lab<br>**Keywords:** Isometric order · Faint study sketches · Clear Japanese palette · Research drawing · Eastern whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 041 prompt.
 
-- **What it looks like:** The subject is broken into clear blocks, layers and cut faces and reassembled on one set of isometric axes, like an architectural model that is still instantly recognisable. A theme drawn from the photo becomes a geometric device, such as a base, a gap, a path or an enclosure, that the subject passes through, fits into, floats above or rests on. Colours are bright, clear Japanese-style tones mixed from the photo, with a matte finish and gentle light. Around it, in wide cream-white space, faint Leonardo-style sketches in pencil or sepia ink, proportion lines, arrows and tiny notes appear; a short title and a few notes run along the isometric axes.
-- **Keywords:** Isometric order · Faint study sketches · Clear Japanese palette · Research drawing · Eastern whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

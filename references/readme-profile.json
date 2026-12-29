@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 041｜Isometric Lab: rebuilds the photo's subject in isometric space as clear blocks, layers and cut faces in soft, bright, matte Japanese-style colours from the photo, and turns a theme taken from the photo into a geometric device — a base, a gap, a path or an enclosure — that the subject passes through, rests on or floats above. Faint Leonardo-style study sketches, proportion lines, arrows and tiny notes in pale pencil or sepia surround it on a wide cream-white ground. A short title and a few notes run along the isometric axes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-041 or asks for isometric illustration, axonometric study drawings or a concept model with sketch notes from a photo.",
+  "skill_description": "XXD Panel 041｜Cream Blocks · Isometric Projection · Inventor's Notebook: rebuilds the photo's subject in isometric space as clear blocks, layers and cut faces in soft, bright, matte Japanese-style colours from the photo, and turns a theme taken from the photo into a geometric device — a base, a gap, a path or an enclosure — that the subject passes through, rests on or floats above. Faint Leonardo-style study sketches, proportion lines, arrows and tiny notes in pale pencil or sepia surround it on a wide cream-white ground. A short title and a few notes run along the isometric axes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-041 or asks for isometric illustration, axonometric study drawings or a concept model with sketch notes from a photo. Formerly Isometric Lab.",
   "short_description": "米白立体块·等距视角重构·发明家笔记：把照片主体和一个主题隐喻搭进清透的等距空间，四周留着淡淡的手稿研究痕迹",
   "zh-CN": {
     "name": "米白立体块·等距视角重构·发明家笔记",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Isometric Lab",
+    "name": "Cream Blocks · Isometric Projection · Inventor's Notebook",
+    "old_name": "Isometric Lab",
+    "open": "The real scene shrinks into a neat pale square block. Faint pencil sketches and measurement lines run all around it, like a designer's working sheet.",
+    "points": [
+      {
+        "title": "Dark sea cut into a clear block",
+        "text": "In the lighthouse one, the sea is cut into a crisp square block, with fine white foam still rippling around the rocks. The water settles into pale layers, and the rough stones are shaved into sharp, faceted shapes. It feels like someone cut a chunk straight from the ocean and set it on a table, making that heavy dark sea look light and clear.",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "The side mirror becomes a billboard",
+        "text": "In the car-window heart picture, the side mirror from the door now stands upright on a raised platform by the road. A thick base sits right underneath it, and the mirror is a good deal bigger than the white car in the lane next to it. That base and the jump in scale give the mirror a new job, turning it into a giant freestanding billboard.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "In the prompt, “creative research traces” handles the faint pencil sketches and measurement lines around the edges. When writing your own, keep those lines pale and draw simple outlines, close-up details, or structural breakdowns, so the rough notes support the main scene.",
+    "trick_prompt": "Break the subject into clear masses, levels, and facets, then rebuild it in isometric projection along unified axes with pale, matte surfaces. Around the edges, add contour sketches, close-up details, and measurement lines in very faint pencil and fine ochre lines.",
+    "when": "Photos with buildings, terrain, or a clear foreground and background: pointed-roof houses, lighthouses, rock caves, or car-window shots looking out onto a street.",
     "tagline": "Builds your photo's subject and one theme drawn from the photo into a light, clear isometric study.",
     "look": "The subject is broken into clear blocks, layers and cut faces and reassembled on one set of isometric axes, like an architectural model that is still instantly recognisable. A theme drawn from the photo becomes a geometric device, such as a base, a gap, a path or an enclosure, that the subject passes through, fits into, floats above or rests on. Colours are bright, clear Japanese-style tones mixed from the photo, with a matte finish and gentle light. Around it, in wide cream-white space, faint Leonardo-style sketches in pencil or sepia ink, proportion lines, arrows and tiny notes appear; a short title and a few notes run along the isometric axes.",
     "traits": ["Isometric order", "Faint study sketches", "Clear Japanese palette", "Research drawing", "Eastern whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "アイソメトリック研究室",
-    "tagline": "写真の主役と、写真から引き出した一つのテーマを、透明感のある等角の研究図に組み立てます。",
+    "name": "オフホワイトの立体・アイソメトリック・発明家のノート",
+    "old_name": "アイソメトリック研究室",
+    "open": "実際の風景が、整った淡い色の四角い台座にぎゅっと収まっています。まわりには淡い鉛筆のスケッチと寸法線が巡り、デザイナーが案を練る途中の下書きみたいです。",
+    "points": [
+      {
+        "title": "暗い海から切り出した、澄んだ水ブロック",
+        "text": "灯台の1枚では、海面がきれいな四角いブロックに切り出され、岩礁のまわりでは白い波が細かく泡立っています。海水は淡い色の層になって重なり、ごつごつした岩は多面体に削られています。海から1つ切り出して机に置いたみたいで、重苦しかった暗い海が、軽くてくっきりした見え方に変わります。",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "街角の看板になったサイドミラー",
+        "text": "車の窓からハートを作る1枚では、もともとドアに付いていたサイドミラーが道路脇の高台に立っています。下には厚みのある台座が付き、ミラー本体はすぐ横の車線を走る白い車よりずっと大きくなっています。台座とサイズの対比で、サイドミラーが街角の大きな立て看板に姿を変えています。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "プロンプトの「創作研究の痕跡」は、まわりの淡い鉛筆スケッチと寸法線を受け持つ指定です。自分で書くときは線をぐっと淡く抑えて、輪郭スケッチや部分拡大、構造分解を添えてみてください。淡い下書きがメインの風景をしっかり支えてくれます。",
+    "trick_prompt": "被写体を明確な立体ブロック、階層、切断面に分解し、アイソメトリックの軸に沿って再構成して、淡い色のマットな質感にする。周囲にはごく淡い鉛筆と黄褐色の細い線で、輪郭スケッチ、部分拡大、寸法線を描く。",
+    "when": "建物や地形がある写真、または前景と背景のある写真に向いています。とんがり屋根の家や灯台、岩の洞窟、街並みが写った車窓の写真などです。",
+    "tagline": "写真の主役と、テーマを表す1つの比喩的なモチーフを写真から取り出し、透明感のあるアイソメトリックのスタディ図として組み立てます。",
     "look": "主役をはっきりしたブロック、層、断面に分け、統一した等角の軸の上で組み直します。建築模型のようでいて、一目で何かがわかります。写真から引き出したテーマは土台、切り欠き、通路、囲いといった幾何学の形になり、主役はそこを通り抜けたり、はまり込んだり、浮かんだり、支えられたりします。色は写真から調合した明るく澄んだ和風の色で、つや消しの質感にやわらかな光。まわりの広い生成りの余白には、レオナルドの手稿のような淡い鉛筆やセピアのスケッチ、比例線、矢印、小さな注記がかすかに浮かび、短いタイトルと少しの注記が等角の軸に沿って並びます。",
-    "traits": ["等角の秩序", "淡い手稿", "澄んだ和の色", "研究図", "東洋の余白"],
+    "traits": ["アイソメトリックの秩序", "淡いスケッチ", "日本らしい透明感のある配色", "スタディ図", "東洋の余白"],
     "good": [
       "構造がはっきりしてブロックに分けられる主役：小さな建物、カメラ、椅子、橋",
       "空間の関係がある場面：階段、中庭、駅のホーム、街角",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "아이소메트릭 연구실",
-    "tagline": "사진의 주인공과 사진에서 길어 올린 하나의 주제를 맑은 아이소메트릭 연구도로 짜 맞춥니다.",
+    "name": "크림색 블록 · 아이소메트릭 재구성 · 발명가 노트",
+    "old_name": "아이소메트릭 연구실",
+    "open": "실제 풍경을 반듯하고 연한 색 네모 받침대 위에 작게 줄여 올려놓았어요. 둘레에는 연한 연필 스케치와 측정선을 빙 둘러 놓아 디자이너의 구상 초안 같아요.",
+    "points": [
+      {
+        "title": "어두운 바다를 맑은 물 블록으로",
+        "text": "등대 그림을 보면 바다를 반듯한 네모 블록으로 잘라 놨는데, 바위 둘레에서 하얀 파도가 잔 거품을 일으켜요. 바닷물은 연한 색으로 층층이 나뉘고, 어수선하던 바위는 각진 다면체로 깎였어요. 바다에서 한 조각을 떼어 책상 위에 올려놓은 듯해서, 짓누르던 어두운 바다가 한결 가볍고 또렷해 보여요.",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "길가 입간판이 된 사이드 미러",
+        "text": "차창 손하트 그림을 보면 원래 차 문에 달려 있던 사이드 미러가 길가 높은 단 위에 서 있어요. 아래로 두꺼운 받침대가 이어지고, 사이드 미러는 옆 차선의 흰 차보다 훨씬 커요. 받침대와 크기 대비 덕분에 사이드 미러가 새 역할을 얻어 길가의 커다란 입간판이 됐어요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "프롬프트의 '창작 연구 흔적'이 주변의 연한 연필 스케치와 측정선을 맡아요. 직접 쓸 때는 선의 진하기를 낮춰 윤곽이나 부분 확대도, 구조 분해도를 그려 주면 초안이 중심 장면을 은은하게 받쳐 줘요.",
+    "trick_prompt": "주 피사체를 명확한 덩어리, 층위, 절단면으로 분해해 아이소메트릭 축에 맞춰 다시 조합하고, 연한 색 무광 재질로 마감함. 주변에는 아주 연한 연필과 황토색 가는 선으로 윤곽 스케치, 부분 확대도, 측정선을 배치함.",
+    "when": "건물이나 지형이 있거나 전경과 배경이 함께 담긴 사진에 잘 맞아요. 뾰족 지붕 집, 등대, 바위 동굴, 거리 풍경이 보이는 차창 사진이 좋아요.",
+    "tagline": "주 피사체와 주제를 담은 은유 하나를 사진에서 끌어내 맑은 색감의 아이소메트릭 연구 도해로 구성합니다.",
     "look": "주인공을 뚜렷한 덩어리, 층, 단면으로 나누어 하나의 아이소메트릭 축 위에서 다시 조립합니다. 건축 모형 같지만 한눈에 무엇인지 알아볼 수 있습니다. 사진에서 길어 올린 주제는 받침, 틈, 길, 둘러싼 구조 같은 기하 형태가 되고, 주인공은 그곳을 통과하거나 끼워지거나 떠 있거나 받쳐집니다. 색은 사진에서 섞어 낸 밝고 맑은 일본풍 색으로 무광 질감에 부드러운 빛을 띱니다. 주변의 넓은 미색 여백에는 레오나르도 다 빈치 수고 같은 옅은 연필이나 세피아 스케치, 비례선, 화살표, 작은 메모가 희미하게 보이고, 짧은 제목과 약간의 메모가 아이소메트릭 축을 따라 놓입니다.",
-    "traits": ["아이소메트릭 질서", "옅은 수고", "맑은 일본풍 색", "연구도", "동양적 여백"],
+    "traits": ["아이소메트릭 질서", "연한 스케치", "일본풍 맑은 색감", "연구 도해", "동양적 여백"],
     "good": [
       "구조가 분명해 덩어리로 나눌 수 있는 대상: 작은 건물, 카메라, 의자, 다리",
       "공간 관계가 있는 장면: 계단, 안뜰, 승강장, 길모퉁이",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "مختبر متساوي القياس",
-    "tagline": "يبني موضوع صورتك وفكرة واحدة مستمدة منها في دراسة إيزومترية صافية الألوان.",
+    "name": "كتل كريمية · إعادة بناء متساوية القياس · دفتر مخترع",
+    "old_name": "مختبر متساوي القياس",
+    "open": "يُصغَّر المشهد الواقعي ليستقر داخل منصة مربعة فاتحة ومرتبة. تحيط بها اسكتشات باهتة بقلم الرصاص وخطوط قياس، كأنها مسودة دراسة لمصمم.",
+    "points": [
+      {
+        "title": "قطع البحر الداكن إلى كتلة ماء صافية",
+        "text": "في صورة المنارة، يُقطَع سطح البحر إلى كتلة مربعة منتظمة، وتظل الأمواج البيضاء تلفّ الصخور برغوة دقيقة. تنقسم المياه إلى طبقات فاتحة، وتُنحَت الصخور المتناثرة في هيئة مجسمات متعددة الأوجه. كأن كتلة الماء قطعة اقتُطعت من البحر ووُضعت على طاولة، فصار البحر الداكن الثقيل خفيفاً وواضحاً.",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "مرآة السيارة لافتة قائمة في الشارع",
+        "text": "في صورة إشارة القلب عند النافذة، المرآة الجانبية التي كانت مثبتة على باب السيارة باتت تنتصب فوق منصة مرتفعة بجانب الطريق. تستند إلى قاعدة سميكة، وتبدو أكبر بوضوح من السيارة البيضاء في المسار المجاور. بفضل القاعدة وتباين الحجم، تتغير هوية المرآة فتتحول إلى لافتة قائمة كبيرة في الشارع.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "تتولى عبارة «آثار بحث إبداعي» في الموجّه رسم الاسكتشات الباهتة بقلم الرصاص وخطوط القياس حول المشهد. عند كتابة الموجّه بنفسك، اجعل الخطوط باهتة، وارسم اسكتشات للخطوط الخارجية أو تفاصيل مكبّرة أو رسوماً تفكيكية للبنية، فتُبرز المسودة المشهد الرئيسي.",
+    "trick_prompt": "فكّك الموضوع إلى كتل ومستويات وأسطح مقطعية واضحة، وأعد تركيبه وفق محاور متساوية القياس بألوان فاتحة وخامات مطفأة. وحول المشهد، ارسم بقلم رصاص باهت جداً وبخطوط دقيقة بلون المغرة اسكتشات للخطوط الخارجية وتفاصيل مكبّرة وخطوط قياس.",
+    "when": "صور المباني أو التضاريس، أو الصور التي تجمع بين مقدمة وخلفية: بيوت بأسقف مدببة، أو منارات، أو كهوف صخرية، أو صور من نافذة سيارة يظهر فيها مشهد شارع.",
+    "tagline": "يجمع موضوع صورتك واستعارة مستمدة من مضمونها في لوحة دراسة صافية متساوية القياس.",
     "look": "يُفكَّك الموضوع إلى كتل وطبقات ومقاطع واضحة ويُعاد تركيبه على محاور إيزومترية موحدة، كأنه نموذج معماري يبقى مع ذلك معروفاً من النظرة الأولى. تتحول فكرة مستمدة من الصورة إلى عنصر هندسي، كقاعدة أو فجوة أو ممر أو بنية تحيط به، يعبره الموضوع أو ينطبق فيه أو يطفو فوقه أو يستند إليه. الألوان فاتحة صافية على الطريقة اليابانية ممزوجة من الصورة، بملمس غير لامع وإضاءة لطيفة. وحوله، في فراغ واسع بلون أبيض كريمي، تظهر بخفوت رسوم دراسية على طريقة دفاتر ليوناردو بالقلم الرصاص أو الحبر البني الداكن، وخطوط نِسب وأسهم وملاحظات صغيرة، ويمتد عنوان قصير وبضع ملاحظات على المحاور الإيزومترية.",
-    "traits": ["نظام إيزومتري", "رسوم دراسية باهتة", "ألوان يابانية صافية", "رسم بحثي", "فراغ شرقي"],
+    "traits": ["نظام متساوي القياس", "اسكتشات باهتة", "ألوان صافية بطابع ياباني", "لوحة دراسة", "مساحة بيضاء بطابع شرق آسيوي"],
     "good": [
       "موضوعات واضحة البنية يمكن تقسيمها إلى كتل: مبنى صغير، كاميرا، كرسي، جسر",
       "مشاهد فيها علاقات مكانية: درج، فناء، رصيف محطة، زاوية شارع",
